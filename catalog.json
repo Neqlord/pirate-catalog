@@ -1,16 +1,10 @@
 {
   "games": {
     "Terraria": {
-      "magnet": "",
-      "version": "1.4.4.9",
+      "magnet": "magnet:?xt=urn:btih:E2CCB078CD2DB01439836A2A5E5F40F3BF685D29&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Terraria%20%5BL%5D%20%5BRUS%20%2B%20ENG%20%2B%207%5D%20(2011%2C%20Adventure)%20(1.4.5.6)%20%5BGOG%5D",
+      "version": "1.4.5.6",
       "size": "400 MB",
-      "desc": "Копайте, сражайтесь, исследуйте!"
-    },
-    "Raft": {
-      "magnet": "",
-      "version": "1.0",
-      "size": "3 GB",
-      "desc": "Выживание в океане!"
+      "desc": "GOG версия, русский + английский"
     }
   }
 }
